@@ -1,0 +1,3 @@
+The protocol:
+Let Alice, Bob and Charlie have access to the following state, named a GHZ state:
+$$\frac{1}{\sqrt{2}} \left(\ket{000} + \ket{111}\right)$$
