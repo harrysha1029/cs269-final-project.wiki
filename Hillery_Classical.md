@@ -17,4 +17,4 @@ The _y_ basis is defined by the two basis vectors:
 
 Fun facts about the _y_ basis:
 * These are the eigenvectors of the Pauli Matrix _Y_ labelled with corresponding eigenvalues
-* We measure these vectors by applying rotation matrices RX(PI/2) and measuring in the standard basis  
+* We measure these vectors by applying rotation matrices RX(PI/2) and measuring in the standard basis (although this is shifted from the desired measurement by a phase, it is enough for calculations)
