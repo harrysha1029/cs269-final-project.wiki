@@ -1,0 +1,4 @@
+This secret sharing scheme [Hillery, Buzek, Berthiaume] was devised to share classical information (a bit string) amongst three parties. It can be also used as a key exchange protocol, where Alice, Bob, and Charlie all have a shared key at the end. 
+
+## Background: 
+There will be two relevant basis to measure in for this protocol, which we will call the _x_ and _y_ basis. 
