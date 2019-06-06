@@ -33,3 +33,18 @@ She sets up by applying the following superposition of function evaluations for 
 **Distribution**:
 
 Alice gives access to the _n_th qubit to the _n_th party. 
+
+**Reconstruction**:
+
+Let parties 1,2...,k get together to reconstruct the secret. They will following 4 steps.
+
+1. Apply the inverse of V[1,2,...,k] to their k registers. 
+2. Cyclically shift their k registers so the qubit in the kth parties register is now the first parties qubit.
+3. Apply V[k+1,...,2k-1] to parties 2,3,...,k registers.
+4. Add a correction factor to each of the registers.
+
+What these four steps are doing is the following process to the quantum state:
+
+![](https://github.com/harrysha1029/cs269-final-project/blob/master/269q_equations/steps.PNG)
+
+So, now the first register contains the original secret. 
